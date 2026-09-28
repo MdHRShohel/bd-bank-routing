@@ -4,13 +4,13 @@ build-backend = "hatchling.build"
 
 [project]
 name = "bd-bank-routing"
-version = "0.1.1"
+version = "0.1.2"
 description = "Bangladesh bank, branch and BEFTN routing data — with the receipts"
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
 license-files = ["LICENSE"]
-authors = [{ name = "Md HR Shohel" }]
+authors = [{ name = "Md. Habibur Rahman Shohel" }]
 keywords = [
   "bangladesh", "bd", "bank", "beftn", "routing", "routing-number",
   "bank-routing-number", "branch", "fintech", "payroll", "banking",
@@ -27,7 +27,9 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/MdHRShohel/bd-bank-routing"
+Homepage = "https://mdhrshohel.github.io/bd-bank-routing/"
+Source = "https://github.com/MdHRShohel/bd-bank-routing"
+Author = "https://shohel.bro.bd"
 Issues = "https://github.com/MdHRShohel/bd-bank-routing/issues"
 
 [tool.hatch.build.targets.wheel]

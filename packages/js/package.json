@@ -1,6 +1,6 @@
 {
   "name": "bd-bank-routing",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Bangladesh bank, branch and BEFTN routing data \u2014 with the receipts",
   "keywords": [
     "bangladesh",
@@ -16,7 +16,11 @@
     "banking"
   ],
   "license": "MIT",
-  "author": "Md HR Shohel",
+  "author": {
+    "name": "Md. Habibur Rahman Shohel",
+    "url": "https://shohel.bro.bd"
+  },
+  "homepage": "https://mdhrshohel.github.io/bd-bank-routing/",
   "repository": {
     "type": "git",
     "url": "https://github.com/MdHRShohel/bd-bank-routing.git"
