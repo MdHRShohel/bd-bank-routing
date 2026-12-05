@@ -2,7 +2,7 @@
 
 **Bangladesh bank routing numbers, branches and districts — with the receipts.**
 
-**→ [Look one up](https://mdhrshohel.github.io/bd-bank-routing/)**
+**→ [Look one up](https://shohel.bro.bd/routing-number)**
 
 Look up any BD bank routing number, or check that the one you already store is
 real, payable, and actually belongs to the bank whose name sits next to it.
