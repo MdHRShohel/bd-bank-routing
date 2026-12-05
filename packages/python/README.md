@@ -146,8 +146,8 @@ not fail — it pays a real account belonging to someone else.**
   `[0-9]{9}` scan returns zero and you conclude it publishes nothing.
 - **Phone numbers look like routings.** `01552490312` contains a plausible
   `015…`; `+88 02 2222…` yields `222289152`.
-- **A bank's own page can be a subset of its own network.** One publishes 70
-  branches and has 147. Trusting the page would delete 39 real ones.
+- **A bank's own page can be a subset of its own network.** One lists 70 of
+  its 147 branches. Trusting it would delete 39 of the 82 already held.
 
 ## The site
 
