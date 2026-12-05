@@ -42,15 +42,16 @@ Then add the topics people search: `bangladesh`, `banking`, `routing-number`,
 
 ## 2. The site (GitHub Pages)
 
-`site/` is committed already built, so Pages needs no build step.
+The lookup lives at https://shohel.bro.bd/routing-number now, so Pages no longer
+serves `site/`. [`.github/workflows/pages.yml`](../.github/workflows/pages.yml)
+publishes only the redirects built by
+[`scripts/build_redirects.py`](../scripts/build_redirects.py): every old URL,
+each `banks/<bank>/` page included, redirects to the same page there.
 
 1. Repository → **Settings → Pages → Source: GitHub Actions**.
-2. Push to `main`. [`.github/workflows/pages.yml`](../.github/workflows/pages.yml)
-   publishes `site/`.
-3. Confirm `https://mdhrshohel.github.io/bd-bank-routing/` serves, then submit
-   `sitemap.xml` in Google Search Console. The 63 per-bank pages are the ones
-   that will pick up long-tail traffic ("sonali bank routing number"), so they
-   are the ones worth watching in Search Console.
+2. Push to `main`.
+3. Confirm `https://mdhrshohel.github.io/bd-bank-routing/banks/sonali-bank-plc/`
+   lands on `https://shohel.bro.bd/routing-number/sonali-bank-plc`.
 
 ## 3. npm
 

@@ -151,6 +151,10 @@ not fail — it pays a real account belonging to someone else.**
 
 ## The site
 
+The public lookup is at [shohel.bro.bd/routing-number](https://shohel.bro.bd/routing-number),
+with a page per bank. The old GitHub Pages address redirects there, page for page
+(`scripts/build_redirects.py`).
+
 `site/` is a static page — no framework, no build step — that does the lookup in
 the browser: paste a routing number and watch it come apart into bank, district,
 branch and check digit, with the source and check-date of whichever bank it

@@ -3,7 +3,7 @@ name: Deploy site to GitHub Pages
 on:
   push:
     branches: [main]
-    paths: ["site/**", ".github/workflows/pages.yml"]
+    paths: ["site/banks/**", "scripts/build_redirects.py", ".github/workflows/pages.yml"]
   workflow_dispatch:
 
 permissions:
@@ -23,11 +23,13 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      # The site is committed already built — no build step, nothing to install.
-      # scripts/check.sh is what keeps the committed output honest.
+      # The lookup lives at https://shohel.bro.bd/routing-number now. Pages
+      # serves only redirects, one per old URL, so links and search results
+      # carry over. site/ still runs locally.
+      - run: python3 scripts/build_redirects.py _pages
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: site
+          path: _pages
       - id: deployment
         uses: actions/deploy-pages@v4
