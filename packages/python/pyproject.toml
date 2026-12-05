@@ -27,7 +27,7 @@ classifiers = [
 dependencies = []
 
 [project.urls]
-Homepage = "https://mdhrshohel.github.io/bd-bank-routing/"
+Homepage = "https://shohel.bro.bd/routing-number"
 Source = "https://github.com/MdHRShohel/bd-bank-routing"
 Author = "https://shohel.bro.bd"
 Issues = "https://github.com/MdHRShohel/bd-bank-routing/issues"

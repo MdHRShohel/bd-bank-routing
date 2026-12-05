@@ -2,7 +2,7 @@
 
 **Bangladesh bank routing numbers, branches and districts — with the receipts.**
 
-**→ [Look one up](https://mdhrshohel.github.io/bd-bank-routing/)**
+**→ [Look one up](https://shohel.bro.bd/routing-number)**
 
 Look up any BD bank routing number, or check that the one you already store is
 real, payable, and actually belongs to the bank whose name sits next to it.
@@ -150,6 +150,10 @@ not fail — it pays a real account belonging to someone else.**
   its 147 branches. Trusting it would delete 39 of the 82 already held.
 
 ## The site
+
+The public lookup is at [shohel.bro.bd/routing-number](https://shohel.bro.bd/routing-number),
+with a page per bank. The old GitHub Pages address redirects there, page for page
+(`scripts/build_redirects.py`).
 
 `site/` is a static page — no framework, no build step — that does the lookup in
 the browser: paste a routing number and watch it come apart into bank, district,
