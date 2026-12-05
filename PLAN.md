@@ -69,8 +69,8 @@ Worth publishing on its own; each cost real debugging:
   `[0-9]{9}` scan returns zero and you conclude the bank publishes nothing.
 * **Phone numbers look like routings.** `01552490312` contains a valid-looking
   `015…`; `+88 02 2222…` yields `222289152`. Read only the labelled field.
-* **A bank's own page can be a subset of its network.** One publishes 70 branches
-  and has 147 — trusting the page would delete 39 real ones.
+* **A bank's own page can be a subset of its network.** One lists 70 of its 147
+  branches — trusting it would delete 39 of the 82 already held.
 * **Wrapped table rows.** A long branch name pushes its routing onto the next
   line in a PDF, leaving a routing with no name.
 
