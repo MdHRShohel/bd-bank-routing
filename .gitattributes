@@ -1,0 +1,4 @@
+# Keep GitHub's language bar about the code, not the generated site and data.
+site/** linguist-generated
+packages/js/src/dataset.ts linguist-generated
+docs/** linguist-documentation
